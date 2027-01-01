@@ -88,7 +88,7 @@ We used balanced class weights so that the models do not ignore the smaller clas
 
 <!-- Run the notebook, copy the output of the LAST cell and paste it here instead of this line. -->
 
-- [**Cohort summary:** 1,700 patients, overall positive case rate (`ZSN = 1`) of 0.232. Missing values: `AGE` (8), `SEX` (0), `systolic_bp` (228), `diastolic_bp` (228), `GB` (9), `endocr_01` (11), `INF_ANAM` (4). Note that 8 patients with missing `AGE` are excluded from the age-group slices (`992 + 700 = 1,692`).
+- [**Cohort summary:** 1,700 patients, overall positive case rate (`ZSN = 1`) of 0.232. Missing values: `AGE` (8), `SEX` (0), `systolic_bp` (228), `diastolic_bp` (228), `GB` (9), `endocr_01` (11), `INF_ANAM` (4). Note that 8 patients with missing `AGE` are excluded from the age-group slices (`992 + 700 = 1,692`)].
 
 ### Overall Results (5-Fold Stratified Cross-Validation, Threshold = 0.5)
 
