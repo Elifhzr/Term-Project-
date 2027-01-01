@@ -28,7 +28,7 @@ The second step matters because a model can look good on average and still miss 
 
 | File | Description |
 |---|---|
-| [Google](https://colab.research.google.com/drive/1J93eqAgM9geVcLkuxMHeV6YWY94mGmCq) | Google Colab notebook with all the code, tables and graphs |
+| [Google Colab](https://colab.research.google.com/drive/1J93eqAgM9geVcLkuxMHeV6YWY94mGmCq) | Google Colab notebook with all the code, tables and graphs |
 | `README.md` | Project description, instructions and report |
 
 ## How to Run the Notebook
