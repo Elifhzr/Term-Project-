@@ -7,15 +7,15 @@ SE309 TERM PROJECT
 
 ## Presentation Video
 
-[Watch the presentation video](PASTE_GOOGLE_DRIVE_LINK_HERE)
+[Watch the presentation video](https://drive.google.com/drive/folders/1JJ4wIHGvDpLnzELe3koDFYJNup_wJvIf)
 
 ## Team Members and Contributions
 
 | Name | Student number | GitHub username | Contribution |
 |---|---|---|---|
-| Gizem Zeynep Söyük | [220205048] | [USERNAME] | **Part 1 – Data preparation:** loading the UCI dataset, combining the blood pressure columns, selecting the features and target, checking missing values |
-| Betül Büyükyiğen | [220205018] | [USERNAME] | **Part 2 – Machine learning:** building the Logistic Regression and Random Forest pipelines, 5-fold cross-validation, calculating the overall metrics |
-| Elif Su Hazar | [220205047] | [USERNAME] | **Part 3 – Fairness audit:** evaluating both models by sex and age group, comparison graphs |
+| Gizem Zeynep Söyük | [220205048] | [mystery-017] | **Part 1 – Data preparation:** loading the UCI dataset, combining the blood pressure columns, selecting the features and target, checking missing values |
+| Betül Büyükyiğen | [220205018] | [betulbk57] | **Part 2 – Machine learning:** building the Logistic Regression and Random Forest pipelines, 5-fold cross-validation, calculating the overall metrics |
+| Elif Su Hazar | [220205047] | [Elifhzr] | **Part 3 – Fairness audit:** evaluating both models by sex and age group, comparison graphs |
 | Ceyda Kasap | [220205046] | [cydkspp] | **Part 4 – Model evaluation:** confusion matrices, examining correct and incorrect predictions |
 
 ## What the Project Does
