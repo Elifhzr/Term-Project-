@@ -34,7 +34,7 @@ The second step matters because a model can look good on average and still miss 
 ## How to Run the Notebook
 
 1. Download `Clinical_Fairness_Audit.ipynb` from this repository.
-2. Open [Google Colab](https://colab.research.google.com), then choose **File → Upload notebook** and select the file.
+2. Open [Google Colab](https://colab.research.google.com/drive/1J93eqAgM9geVcLkuxMHeV6YWY94mGmCq), then choose **File → Upload notebook** and select the file.
 3. Choose **Runtime → Run all**.
 
 An internet connection is needed. The first code cell installs `ucimlrepo`, and the dataset is then downloaded automatically from UCI, so no data file has to be uploaded. The other libraries used are `pandas`, `matplotlib` and `scikit-learn`, which are already available in Colab.
