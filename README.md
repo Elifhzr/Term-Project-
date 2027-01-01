@@ -87,7 +87,34 @@ We used balanced class weights so that the models do not ignore the smaller clas
 ## 3. Results
 
 <!-- Run the notebook, copy the output of the LAST cell and paste it here instead of this line. -->
-**[PASTE THE OUTPUT OF THE LAST NOTEBOOK CELL HERE]**
+**[## 3. Results
+
+- **Cohort summary:** 1,700 patients, overall positive case rate (`ZSN = 1`) of 0.232. Missing values: `AGE` (8), `SEX` (0), `systolic_bp` (228), `diastolic_bp` (228), `GB` (9), `endocr_01` (11), `INF_ANAM` (4). Note that 8 patients with missing `AGE` are excluded from the age-group slices (`992 + 700 = 1,692`).
+
+### Overall Results (5-Fold Stratified Cross-Validation, Threshold = 0.5)
+
+| Model | n | positive_rate | AUC | accuracy | recall | precision | false_positive_rate |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Logistic Regression | 1700 | 0.232 | 0.611 | 0.598 | 0.530 | 0.296 | 0.381 |
+| Random Forest | 1700 | 0.232 | 0.596 | 0.595 | 0.508 | 0.288 | 0.378 |
+
+### Logistic Regression: Group Results
+
+| Group | n | positive_rate | AUC | accuracy | recall | precision | false_positive_rate |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Female | 635 | 0.285 | 0.588 | 0.439 | 0.801 | 0.312 | 0.705 |
+| Male | 1065 | 0.200 | 0.596 | 0.693 | 0.300 | 0.264 | 0.209 |
+| Under 65 | 992 | 0.190 | 0.585 | 0.746 | 0.223 | 0.284 | 0.132 |
+| 65 and above | 700 | 0.291 | 0.556 | 0.387 | 0.819 | 0.299 | 0.790 |
+
+### Random Forest: Group Results
+
+| Group | n | positive_rate | AUC | accuracy | recall | precision | false_positive_rate |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Female | 635 | 0.285 | 0.539 | 0.430 | 0.713 | 0.294 | 0.683 |
+| Male | 1065 | 0.200 | 0.595 | 0.694 | 0.333 | 0.278 | 0.216 |
+| Under 65 | 992 | 0.190 | 0.567 | 0.738 | 0.218 | 0.266 | 0.141 |
+| 65 and above | 700 | 0.291 | 0.513 | 0.391 | 0.775 | 0.294 | 0.766 |]**
 
 ## 4. Conclusion
 
