@@ -118,7 +118,8 @@ We used balanced class weights so that the models do not ignore the smaller clas
 
 ## 4. Conclusion
 
-**[WRITE 3–4 SENTENCES AFTER RUNNING: which model had the higher AUC, how recall differed between women and men, how it differed between the age groups, and whether the models perform similarly for all groups.]**
+**
+[Logistic Regression achieved a higher overall AUC than Random Forest (0.611 vs. 0.596). Recall differed sharply by sex, with women showing much higher recall than men (0.801 vs. 0.300 for Logistic Regression; 0.713 vs. 0.333 for Random Forest). Age disparities were similarly pronounced, as patients aged 65 and above had much higher recall than those under 65 (0.819 vs. 0.223 for Logistic Regression; 0.775 vs. 0.218 for Random Forest). Therefore, neither model performs similarly across all groups at the 0.5 threshold, indicating substantial fairness gaps.]**
 
 ## 5. Limitations
 
