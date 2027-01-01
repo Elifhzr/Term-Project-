@@ -87,9 +87,8 @@ We used balanced class weights so that the models do not ignore the smaller clas
 ## 3. Results
 
 <!-- Run the notebook, copy the output of the LAST cell and paste it here instead of this line. -->
-**[## 3. Results
 
-- **Cohort summary:** 1,700 patients, overall positive case rate (`ZSN = 1`) of 0.232. Missing values: `AGE` (8), `SEX` (0), `systolic_bp` (228), `diastolic_bp` (228), `GB` (9), `endocr_01` (11), `INF_ANAM` (4). Note that 8 patients with missing `AGE` are excluded from the age-group slices (`992 + 700 = 1,692`).
+- [**Cohort summary:** 1,700 patients, overall positive case rate (`ZSN = 1`) of 0.232. Missing values: `AGE` (8), `SEX` (0), `systolic_bp` (228), `diastolic_bp` (228), `GB` (9), `endocr_01` (11), `INF_ANAM` (4). Note that 8 patients with missing `AGE` are excluded from the age-group slices (`992 + 700 = 1,692`).
 
 ### Overall Results (5-Fold Stratified Cross-Validation, Threshold = 0.5)
 
@@ -118,8 +117,7 @@ We used balanced class weights so that the models do not ignore the smaller clas
 
 ## 4. Conclusion
 
-**
-[Logistic Regression achieved a higher overall AUC than Random Forest (0.611 vs. 0.596). Recall differed sharply by sex, with women showing much higher recall than men (0.801 vs. 0.300 for Logistic Regression; 0.713 vs. 0.333 for Random Forest). Age disparities were similarly pronounced, as patients aged 65 and above had much higher recall than those under 65 (0.819 vs. 0.223 for Logistic Regression; 0.775 vs. 0.218 for Random Forest). Therefore, neither model performs similarly across all groups at the 0.5 threshold, indicating substantial fairness gaps.]**
+[Logistic Regression achieved a higher overall AUC than Random Forest (0.611 vs. 0.596). Recall differed sharply by sex, with women showing much higher recall than men (0.801 vs. 0.300 for Logistic Regression; 0.713 vs. 0.333 for Random Forest). Age disparities were similarly pronounced, as patients aged 65 and above had much higher recall than those under 65 (0.819 vs. 0.223 for Logistic Regression; 0.775 vs. 0.218 for Random Forest). Therefore, neither model performs similarly across all groups at the 0.5 threshold, indicating substantial fairness gaps.]
 
 ## 5. Limitations
 
